@@ -1,5 +1,7 @@
 # How much history should a conformal predictor keep?
 
+**[Open the live demo on GitHub Pages](https://naortm.github.io/conformal-prediction-beyond-exchangeability/)**
+
 This Learning Systems project studies weighted split conformal regression after a distribution change. It reproduces the split experiment in [Barber et al. (2023)](https://arxiv.org/abs/2202.13415v5) and tests two extensions.
 
 The **hard restart** detects a change on training rows and drops earlier rows from both fitting and calibration. The **guarded restart** restores a fraction of the old weights when the new fit has too little information in a predictor direction.
@@ -17,7 +19,9 @@ The **hard restart** detects a change on training rows and drops earlier rows fr
 
 ## Try the demo
 
-Download the submission ZIP, extract it and open `software/demo.html` in a browser. Press **3** to load the stress test, then **Space** to reveal the response. Switch the information floor between **5%** and **10%** to see how the interval changes. The demo runs offline.
+Press **3** to load the stress test, then **Space** to reveal the response. Switch the information floor between **5%** and **10%** to see how the interval changes.
+
+For an offline backup, extract the submission ZIP and open `software/demo.html` in a browser. GitHub Pages serves the same file from `docs/index.html`. To publish an updated demo, copy the rebuilt HTML to that path and push it to `main`.
 
 ## Main findings
 
