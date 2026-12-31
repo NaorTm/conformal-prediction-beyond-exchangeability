@@ -1,0 +1,5 @@
+Python 3.12.1, NumPy 2.5.5
+trials=200, seed=12345, permutation_seed=98765
+Settings(alpha=0.1, rho=0.99, burn=100, old=52, recent=12, threshold=8.0, floor=0.1)
+Sensitivity thresholds=(5.0, 12.0)
+Floors=(0.05, 0.2)

@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+.pytest_cache/
+.DS_Store
+Thumbs.db
+~$*
+*.log
+software/smoke/
+software/rerun/
+software/rebuilt.pdf
+software/demo_rebuilt.html
